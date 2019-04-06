@@ -1,9 +1,9 @@
-## HexCoords
+## [HexCoords](https://github.com/pgeerkens/HexGridUtilitiesForGames/blob/master/HexUtilities/HexCoords.cs)
 
-The implementation of the **User** and **Canon **coordinate systems is in a single struct **HexCoords**.
+The implementation of the **User** and **Canon** coordinate systems is in a single struct **HexCoords**.
 
 ### Static Factory Methods
-There are several, but they all devolve to these two and a single private instance constructor, plus two static transformation matrices between the **User** and **Canon **coordinate systems.
+There are several, but they all devolve to these two and a single private instance constructor, plus two static transformation matrices between the **User** and **Canon** coordinate systems.
 
     /// <summary>Create a new instance at the specified vector offset as interpreted in the Canon(ical) frame.</summary>
     public static HexCoords NewCanonCoords (IntVector2D vector)
@@ -21,7 +21,7 @@ There are several, but they all devolve to these two and a single private instan
     static readonly IntMatrix2D _matrixUserToCanon = new IntMatrix2D(2, 1,  0,2,  0,0,  2);
     static readonly IntMatrix2D _matrixCanonToUser = new IntMatrix2D(2,-1,  0,2,  0,1,  2);
 
-Note that for simplicity both the User and Canon coordinate values are immediately stored for every instance. The algebraic work is delegated to an implementation of integer linear algebra in the two structs IntVector2D and IntMatrix2D.
+Note that for simplicity both the **User** and **Canon** coordinate values are immediately stored for every instance. The algebraic work is delegated to an implementation of integer linear algebra in the two structs IntVector2D and IntMatrix2D.
 
 ### Instance Properties
 
